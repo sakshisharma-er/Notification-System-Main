@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const API_BASE = import.meta.env.VITE_API_URL || 'https://notification-system-main.onrender.com/'
+const API_BASE = import.meta.env.VITE_API_URL || 'https://notification-system-main.onrender.com'
 
 const CHANNELS = [
   { key: 'whatsapp', label: 'WhatsApp' },
